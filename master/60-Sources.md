@@ -2,9 +2,9 @@
 document_id: university_data-science-and-artificial-intelligence_de:quellenverzeichnis
 series_id: university_data-science-and-artificial-intelligence_de:_index
 series_part: 244
-document_version: 0.1.1
+document_version: 0.1.2
 created: '2026-11-21'
-updated: '2026-11-27'
+updated: '2026-11-29'
 title: Quellenverzeichnis
 author: Stephan Kühn
 document_type: Quellenverzeichnis
@@ -448,6 +448,10 @@ Das Verzeichnis umfasst die Quellenangaben der Lektionen M1–M31. Abrufvermerke
 - [DFG: Leitlinie 12 – Dokumentation](https://www.wissenschaftliche-integritaet.de/en/gl-12-395172) · Fundstelle gemäß Linkbezeichnung; dokumentierte Themenzuordnung: Reproduzierbarkeit, Ablation und Fehlersuche; Projektarbeit mit dokumentierter Daten- und Modellpipeline; Masterarbeitsplanung, Limitationen und offene Forschungsfragen · Abrufdatum unbekannt · [M31-L4](30-M31-L04.md), [M31-L5](30-M31-L05.md), [M31-L7](30-M31-L07.md)
 
 - [DFG: Kodex – Übersicht](https://www.wissenschaftliche-integritaet.de/en/code) · Fundstelle gemäß Linkbezeichnung; dokumentierte Themenzuordnung: Forschungsbericht, Peer Review und wissenschaftliche Präsentation; Masterarbeitsplanung, Limitationen und offene Forschungsfragen · Abrufdatum unbekannt · [M31-L6](30-M31-L06.md), [M31-L7](30-M31-L07.md)
+- [National Academies – Data Science for Undergraduates: Knowledge for Data Scientists (2018)](https://www.nationalacademies.org/read/25104/chapter/4) · Kapitel 2: Statistik, Datenmanagement, Modellbewertung, Reproduzierbarkeit und Fachkontext · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
+- [UMBC – A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence](https://ebiquity.umbc.edu/paper/html/id/1199/A-Proposal-for-the-Dartmouth-Summer-Research-Project-on-Artificial-Intelligence) · Abstract und historische Notiz: Antrag 1955, Workshop 1956 · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
+- [scikit-learn 1.7 – Common pitfalls and recommended practices](https://scikit-learn.org/1.7/common_pitfalls.html) · Abschnitt 11.2.1: Trennung von Trainings- und Testdaten · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
+- [NIST – AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) · Einleitung: freiwilliger Risikorahmen und Profil für generative KI (2024) · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
 
 ## Navigation {#S2}
 
