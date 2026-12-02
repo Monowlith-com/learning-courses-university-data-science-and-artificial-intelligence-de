@@ -235,9 +235,9 @@ Das Verzeichnis umfasst die Quellenangaben der Lektionen M1–M31. Abrufvermerke
 
 - [Cunningham: Causal Inference: The Remix, Kap. 7](https://mixtape.scunning.com/07-instrumental_variables) · Fundstelle gemäß Linkbezeichnung; dokumentierte Themenzuordnung: Instrumentvariablen und natürliche Experimente · Zuletzt abgerufen: 2026-11-20 · [M21-L4](30-M21-L04.md)
 
-- [Cunningham: Causal Inference: The Remix, Kap. 9](https://mixtape.scunning.com/09-difference_in_differences) · Fundstelle gemäß Linkbezeichnung; dokumentierte Themenzuordnung: Difference-in-Differences und Regressionsdiskontinuität · Zuletzt abgerufen: 2026-11-20 · [M21-L5](30-M21-L05.md)
+- [Cunningham: Causal Inference: The Remix, Kap. 9](https://mixtape.scunning.com/09-difference_in_differences) · Kapitel 9: Difference-in-Differences; Vergleich der Veränderungen zwischen Behandlungs- und Kontrollgruppe · Zuletzt abgerufen: 2026-11-20 · [M21-L5](30-M21-L05.md)
 
-- [Cunningham: Causal Inference: The Remix, Kap. 6](https://mixtape.scunning.com/06-regression_discontinuity) · Fundstelle gemäß Linkbezeichnung; dokumentierte Themenzuordnung: Difference-in-Differences und Regressionsdiskontinuität · Zuletzt abgerufen: 2026-11-20 · [M21-L5](30-M21-L05.md)
+- [Cunningham: Causal Inference: The Remix, Kap. 6](https://mixtape.scunning.com/06-regression_discontinuity) · Kapitel 6: Regressionsdiskontinuität; Vergleich an der Zuweisungsschwelle · Zuletzt abgerufen: 2026-11-20 · [M21-L5](30-M21-L05.md)
 
 - [Imai, Keele und Yamamoto (2010): Identification, Inference and Sensitivity Analysis for Causal Mediation Effects](https://imai.fas.harvard.edu/research/mediation/) · Fundstelle gemäß Linkbezeichnung; dokumentierte Themenzuordnung: Mediation, Sensitivitätsanalyse und kausales maschinelles Lernen · Zuletzt abgerufen: 2026-11-20 · [M21-L6](30-M21-L06.md)
 
